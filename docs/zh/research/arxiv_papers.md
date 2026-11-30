@@ -3,9 +3,19 @@
 这是我通过脚本制作的论文速递版面，它将在北京时间每天早上八点调用 GitHub 机器人自动扫描 [arXiv](https://arxiv.org/) 上的关于 Knockoff 与 Conformal Prediction 的统计学论文。
 
 
-> 更新于: 2026-11-25
+> 更新于: 2026-11-30
 
 ---
+### Releasing Low-Carbon Concrete Mixes on Model Predictions: A Case Study of Miscalibration at the Selected Mix and of Release Protocols with a Guaranteed Failure Rate 
+
+- [ ] **分类**: Conformal | **日期**: 2026-11-26
+- **链接**: [PDF](http://arxiv.org/abs/2611.35497v1)
+
+!!! note "AI 核心解读"
+
+    该论文通过重复抽样揭示了在模型预测下选取最优配合比时存在的系统性误校准：高斯过程强度模型虽RMSE仅0.9 MPa，但在其判定合规的最便宜配合比处报告0.985的合规概率而实际仅0.727，从统计上刻画了“择优选择”对模型高估强度的选择性偏差。论文进一步构造了以校准试验设计固定似然比的加权保形预测释放协议，在有限样本、不假定模型正确的条件下给出释放强度不合格配合比的失败率上界，并证明该界在各碳预算下均成立，但同时从期望损失比较中区分了“保证失败率”与“有用释放策略”这两个常被混淆的统计目标。
+
+
 ### probly: Uncertainty-Aware Machine Learning 
 
 - [ ] **分类**: Conformal | **日期**: 2026-11-22
