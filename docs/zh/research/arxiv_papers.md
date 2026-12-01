@@ -3,9 +3,28 @@
 这是我通过脚本制作的论文速递版面，它将在北京时间每天早上八点调用 GitHub 机器人自动扫描 [arXiv](https://arxiv.org/) 上的关于 Knockoff 与 Conformal Prediction 的统计学论文。
 
 
-> 更新于: 2026-11-30
+> 更新于: 2026-12-01
 
 ---
+### Select-then-Knock: Multi-Split Feature Selection for Compact Biomarker Nomination 
+
+- [ ] **分类**: Knockoff | **日期**: 2026-11-15
+- **链接**: [PDF](http://arxiv.org/abs/2611.37993v1)
+
+!!! note "AI 核心解读"
+
+    该论文将弹性网稳定性选择与近似Model-X knockoff滤波结合为多分裂选择-检验流程，并针对基于频率的聚合推导了分裂间一致性与保留特征数之间的确定性界，以及在固定数据集独立同分布重复下期望误选数的条件界，从而刻画了频率聚合何时抑制误选、何时强化持续性错误。其构造的评分/筛选机制通过样本子集间选择与检验的分离及预设保留频率阈值实现紧凑特征提名，理论上明确了该聚合策略的误选控制边界与无FDR保证的局限。
+
+### Online Conformal Prediction Methods for Sequential Loss Minimization 
+
+- [ ] **分类**: Conformal | **日期**: 2026-11-27
+- **链接**: [PDF](http://arxiv.org/abs/2611.38217v1)
+
+!!! note "AI 核心解读"
+
+    提出决策感知的在线共形预测（DCP）：构造与下游动作和损失耦合的预测集序列，并基于该集合以稳健方式选取动作，而非依赖可能失准的概率分类器计算期望损失。理论上证明该方法满足长期经验覆盖率保证，并给出有界的遗憾（regret）界。
+
+
 ### Releasing Low-Carbon Concrete Mixes on Model Predictions: A Case Study of Miscalibration at the Selected Mix and of Release Protocols with a Guaranteed Failure Rate 
 
 - [ ] **分类**: Conformal | **日期**: 2026-11-26

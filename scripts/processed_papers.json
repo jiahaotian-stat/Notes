@@ -1720,5 +1720,17 @@
         "date": "2026-11-26",
         "tag": "Conformal",
         "status": "todo"
+    },
+    "2611.37993v1": {
+        "title": "Select-then-Knock: Multi-Split Feature Selection for Compact Biomarker Nomination",
+        "date": "2026-11-15",
+        "tag": "Knockoff",
+        "status": "todo"
+    },
+    "2611.38217v1": {
+        "title": "Online Conformal Prediction Methods for Sequential Loss Minimization",
+        "date": "2026-11-27",
+        "tag": "Conformal",
+        "status": "todo"
     }
 }
