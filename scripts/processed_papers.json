@@ -1732,5 +1732,17 @@
         "date": "2026-11-27",
         "tag": "Conformal",
         "status": "todo"
+    },
+    "2612.00666v1": {
+        "title": "A local knockoff filter for controlling the boundary false discovery rate",
+        "date": "2026-12-01",
+        "tag": "Knockoff",
+        "status": "todo"
+    },
+    "2612.00481v1": {
+        "title": "Controlling the bFDR in a Two-Groups Model with an Unknown Symmetric Null",
+        "date": "2026-11-30",
+        "tag": "Knockoff",
+        "status": "todo"
     }
 }

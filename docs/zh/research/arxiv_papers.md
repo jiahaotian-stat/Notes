@@ -3,9 +3,28 @@
 这是我通过脚本制作的论文速递版面，它将在北京时间每天早上八点调用 GitHub 机器人自动扫描 [arXiv](https://arxiv.org/) 上的关于 Knockoff 与 Conformal Prediction 的统计学论文。
 
 
-> 更新于: 2026-12-01
+> 更新于: 2026-12-02
 
 ---
+### A local knockoff filter for controlling the boundary false discovery rate 
+
+- [ ] **分类**: Knockoff | **日期**: 2026-12-01
+- **链接**: [PDF](http://arxiv.org/abs/2612.00666v1)
+
+!!! note "AI 核心解读"
+
+    该论文在knockoff框架下构造了局部knockoff过滤器，仅依赖零假设W统计量的对称性进行统计推导，从而在保持knockoff变量构造与特征重要性统计量选择灵活性的同时实现边界错误发现率（bFDR）控制。其理论性质在于直接约束决策边界处最弱被选变量的零假设风险，避免了标准FDR控制中弱选择“搭便车”的问题，并兼容固定X与模型X两种knockoff设定。
+
+### Controlling the bFDR in a Two-Groups Model with an Unknown Symmetric Null 
+
+- [ ] **分类**: Knockoff | **日期**: 2026-11-30
+- **链接**: [PDF](http://arxiv.org/abs/2612.00481v1)
+
+!!! note "AI 核心解读"
+
+    该论文在零分布未知但关于零对称的两组模型下，利用统计量符号（按绝对值排序）构造类似SeqStep+的序贯截断规则，并通过有限样本下的单调性假设推导出对bFDR（即最差被选者局部FDR的期望最大值）的非渐近控制。其核心创新在于将bFDR控制从已知均匀零分布推广至仅需对称零分布的情形，并给出该符号型评分/截断程序的有限样本理论保证。
+
+
 ### Select-then-Knock: Multi-Split Feature Selection for Compact Biomarker Nomination 
 
 - [ ] **分类**: Knockoff | **日期**: 2026-11-15
