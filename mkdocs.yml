@@ -146,6 +146,7 @@ plugins:
             "第六章：贝叶斯规则": "Ch 6: Bayes' Rule"
             "第七章：Minimax": "Ch 7: Minimax"
             "第八章：Delta方法": "Ch 8: Delta Method"
+            "第九章: 最大似然": "Ch 9: Maximum Likelihood"
             "🔲 矩阵计算": "🔲 Matrix Computation"
             "矩阵计算课程概览": "Matrix Computation Course Overview"
             "第一章：矩阵范数": "Ch 1: Matrix Norms"
@@ -314,6 +315,8 @@ nav:
               - 第六章：贝叶斯规则: zh/Advanced_Stat/6Bayes.md
               - 第七章：Minimax: zh/Advanced_Stat/7AdmissibilityAndMinimaxity.md
               - 第八章：Delta方法: zh/Advanced_Stat/8ConsistencyAndDeltaMethod.md
+              - 第九章:最大似然: zh/Advanced_Stat/9MaximumLikelihoodAndQuantileAsymptotics.md
+
           - 📝 习题:
               - Homework 1: zh/Advanced_Stat/sol_1.md
               - Homework 2: zh/Advanced_Stat/sol_2.md
