@@ -158,6 +158,12 @@ plugins:
             "第四章：特殊线性系统": "Ch 4: Special Linear Systems"
             "第五章：正定矩阵": "Ch 5: Positive Definite Matrices"
             "第六章：快速傅里叶变换": "Ch 6: Fast Fourier Transform"
+            "第七章：正交变换": "Ch 7: Orthogonal Transformations"
+            "第八章：QR分解": "Ch 8: QR Decomposition"
+            "第九章：广义逆": "Ch 9: Pseudoinverses"
+            "第十章：特征值问题": "Ch 10: Eigenvalue Problems"
+            "第十一章：特征值扰动": "Ch 11: Eigenvalue Perturbation"
+
             "🤖 统计学习": "🤖 Statistical Learning"
             "统计学习课程概览": "Statistical Learning Course Overview"
             "第一章：KNN": "Ch 1: K-Nearest Neighbors"
@@ -336,6 +342,11 @@ nav:
               - 第四章：特殊线性系统: zh/Matrix_Comp/4SpecialLinearSystems.md
               - 第五章：正定矩阵: zh/Matrix_Comp/5PositiveDefiniteAndBandedSystems.md
               - 第六章：快速傅里叶变换: zh/Matrix_Comp/6FastFourierTransformAndPoissonEquation.md
+              - 第七章：正交变换: zh/Matrix_Comp/7PoissonOrthogonalTransformationsAndQR.md
+              - 第八章：QR分解: zh/Matrix_Comp/8ThinQRLeastSquaresAndColumnPivoting.md
+              - 第九章：广义逆: zh/Matrix_Comp/9NumericalRankPseudoinversesAndUnderdeterminedSystems.md
+              - 第十章：特征值问题: zh/Matrix_Comp/10UnsymmetricEigenvalueProblems.md
+              - 第十一章：特征值扰动: zh/Matrix_Comp/11EigenvaluePerturbationAndQRIteration.md
       - 🤖 统计学习:
           - 统计学习课程概览: zh/Statistical_Learning/0Intro.md
           - 📖 笔记:
