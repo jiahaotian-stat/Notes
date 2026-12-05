@@ -147,6 +147,9 @@ plugins:
             "第七章：Minimax": "Ch 7: Minimax"
             "第八章：Delta方法": "Ch 8: Delta Method"
             "第九章: 最大似然": "Ch 9: Maximum Likelihood"
+            "第十章：似然检验": "Ch 10: Likelihood Ratio Tests"
+            "第十一章：经验似然": "Ch 11: Empirical Likelihood"
+            "第十二章：UMP检验": "Ch 12: UMP Tests"
             "🔲 矩阵计算": "🔲 Matrix Computation"
             "矩阵计算课程概览": "Matrix Computation Course Overview"
             "第一章：矩阵范数": "Ch 1: Matrix Norms"
@@ -316,6 +319,9 @@ nav:
               - 第七章：Minimax: zh/Advanced_Stat/7AdmissibilityAndMinimaxity.md
               - 第八章：Delta方法: zh/Advanced_Stat/8ConsistencyAndDeltaMethod.md
               - 第九章:最大似然: zh/Advanced_Stat/9MaximumLikelihoodAndQuantileAsymptotics.md
+              - 第十章：似然检验: zh/Advanced_Stat/10EfficientEstimationAndLikelihoodTests.md
+              - 第十一章：经验似然: zh/Advanced_Stat/11EmpiricalLikelihoodAndNonparametricLikelihood.md
+              - 第十二章：UMP检验: zh/Advanced_Stat/12NeymanPearsonMLRAndOneSidedUMPTests.md
 
           - 📝 习题:
               - Homework 1: zh/Advanced_Stat/sol_1.md
