@@ -407,6 +407,20 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://jiahaotian-stat.github.io/Notes/en/Matrix_Comp/0Intro/"/>
     </url>
     <url>
+        <loc>https://jiahaotian-stat.github.io/Notes/Matrix_Comp/10UnsymmetricEigenvalueProblems/</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jiahaotian-stat.github.io/Notes/Matrix_Comp/10UnsymmetricEigenvalueProblems/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jiahaotian-stat.github.io/Notes/en/Matrix_Comp/10UnsymmetricEigenvalueProblems/"/>
+    </url>
+    <url>
+        <loc>https://jiahaotian-stat.github.io/Notes/Matrix_Comp/11EigenvaluePerturbationAndQRIteration/</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jiahaotian-stat.github.io/Notes/Matrix_Comp/11EigenvaluePerturbationAndQRIteration/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jiahaotian-stat.github.io/Notes/en/Matrix_Comp/11EigenvaluePerturbationAndQRIteration/"/>
+    </url>
+    <url>
         <loc>https://jiahaotian-stat.github.io/Notes/Matrix_Comp/1Matrix_norm/</loc>
         <lastmod>2026-12-05</lastmod>
         <changefreq>daily</changefreq>
@@ -447,6 +461,27 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="zh" href="https://jiahaotian-stat.github.io/Notes/Matrix_Comp/6FastFourierTransformAndPoissonEquation/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://jiahaotian-stat.github.io/Notes/en/Matrix_Comp/6FastFourierTransformAndPoissonEquation/"/>
+    </url>
+    <url>
+        <loc>https://jiahaotian-stat.github.io/Notes/Matrix_Comp/7PoissonOrthogonalTransformationsAndQR/</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jiahaotian-stat.github.io/Notes/Matrix_Comp/7PoissonOrthogonalTransformationsAndQR/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jiahaotian-stat.github.io/Notes/en/Matrix_Comp/7PoissonOrthogonalTransformationsAndQR/"/>
+    </url>
+    <url>
+        <loc>https://jiahaotian-stat.github.io/Notes/Matrix_Comp/8ThinQRLeastSquaresAndColumnPivoting/</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jiahaotian-stat.github.io/Notes/Matrix_Comp/8ThinQRLeastSquaresAndColumnPivoting/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jiahaotian-stat.github.io/Notes/en/Matrix_Comp/8ThinQRLeastSquaresAndColumnPivoting/"/>
+    </url>
+    <url>
+        <loc>https://jiahaotian-stat.github.io/Notes/Matrix_Comp/9NumericalRankPseudoinversesAndUnderdeterminedSystems/</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jiahaotian-stat.github.io/Notes/Matrix_Comp/9NumericalRankPseudoinversesAndUnderdeterminedSystems/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jiahaotian-stat.github.io/Notes/en/Matrix_Comp/9NumericalRankPseudoinversesAndUnderdeterminedSystems/"/>
     </url>
     <url>
         <loc>https://jiahaotian-stat.github.io/Notes/Real_analysis/0Intro/</loc>
@@ -1303,6 +1338,20 @@
         <xhtml:link rel="alternate" hreflang="zh" href="https://jiahaotian-stat.github.io/Notes/Matrix_Comp/0Intro/"/>
     </url>
     <url>
+        <loc>https://jiahaotian-stat.github.io/Notes/en/Matrix_Comp/10UnsymmetricEigenvalueProblems/</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jiahaotian-stat.github.io/Notes/en/Matrix_Comp/10UnsymmetricEigenvalueProblems/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jiahaotian-stat.github.io/Notes/Matrix_Comp/10UnsymmetricEigenvalueProblems/"/>
+    </url>
+    <url>
+        <loc>https://jiahaotian-stat.github.io/Notes/en/Matrix_Comp/11EigenvaluePerturbationAndQRIteration/</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jiahaotian-stat.github.io/Notes/en/Matrix_Comp/11EigenvaluePerturbationAndQRIteration/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jiahaotian-stat.github.io/Notes/Matrix_Comp/11EigenvaluePerturbationAndQRIteration/"/>
+    </url>
+    <url>
         <loc>https://jiahaotian-stat.github.io/Notes/en/Matrix_Comp/1Matrix_norm/</loc>
         <lastmod>2026-12-05</lastmod>
         <changefreq>daily</changefreq>
@@ -1343,6 +1392,27 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://jiahaotian-stat.github.io/Notes/en/Matrix_Comp/6FastFourierTransformAndPoissonEquation/"/>
         <xhtml:link rel="alternate" hreflang="zh" href="https://jiahaotian-stat.github.io/Notes/Matrix_Comp/6FastFourierTransformAndPoissonEquation/"/>
+    </url>
+    <url>
+        <loc>https://jiahaotian-stat.github.io/Notes/en/Matrix_Comp/7PoissonOrthogonalTransformationsAndQR/</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jiahaotian-stat.github.io/Notes/en/Matrix_Comp/7PoissonOrthogonalTransformationsAndQR/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jiahaotian-stat.github.io/Notes/Matrix_Comp/7PoissonOrthogonalTransformationsAndQR/"/>
+    </url>
+    <url>
+        <loc>https://jiahaotian-stat.github.io/Notes/en/Matrix_Comp/8ThinQRLeastSquaresAndColumnPivoting/</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jiahaotian-stat.github.io/Notes/en/Matrix_Comp/8ThinQRLeastSquaresAndColumnPivoting/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jiahaotian-stat.github.io/Notes/Matrix_Comp/8ThinQRLeastSquaresAndColumnPivoting/"/>
+    </url>
+    <url>
+        <loc>https://jiahaotian-stat.github.io/Notes/en/Matrix_Comp/9NumericalRankPseudoinversesAndUnderdeterminedSystems/</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jiahaotian-stat.github.io/Notes/en/Matrix_Comp/9NumericalRankPseudoinversesAndUnderdeterminedSystems/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jiahaotian-stat.github.io/Notes/Matrix_Comp/9NumericalRankPseudoinversesAndUnderdeterminedSystems/"/>
     </url>
     <url>
         <loc>https://jiahaotian-stat.github.io/Notes/en/Real_analysis/0Intro/</loc>
