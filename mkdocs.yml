@@ -323,7 +323,7 @@ nav:
               - 第六章：贝叶斯规则: zh/Advanced_Stat/6Bayes.md
               - 第七章：Minimax: zh/Advanced_Stat/7AdmissibilityAndMinimaxity.md
               - 第八章：Delta方法: zh/Advanced_Stat/8ConsistencyAndDeltaMethod.md
-              - 第九章:最大似然: zh/Advanced_Stat/9MaximumLikelihoodAndQuantileAsymptotics.md
+              - 第九章：最大似然: zh/Advanced_Stat/9MaximumLikelihoodAndQuantileAsymptotics.md
               - 第十章：似然检验: zh/Advanced_Stat/10EfficientEstimationAndLikelihoodTests.md
               - 第十一章：经验似然: zh/Advanced_Stat/11EmpiricalLikelihoodAndNonparametricLikelihood.md
               - 第十二章：UMP检验: zh/Advanced_Stat/12NeymanPearsonMLRAndOneSidedUMPTests.md
