@@ -3,9 +3,19 @@
 这是我通过脚本制作的论文速递版面，它将在北京时间每天早上八点调用 GitHub 机器人自动扫描 [arXiv](https://arxiv.org/) 上的关于 Knockoff 与 Conformal Prediction 的统计学论文。
 
 
-> 更新于: 2026-12-02
+> 更新于: 2026-12-06
 
 ---
+### Conformal Predictive Recognition for Goodness of Fit 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-02
+- **链接**: [PDF](http://arxiv.org/abs/2612.04605v1)
+
+!!! note "AI 核心解读"
+
+    该论文构造了基于预测区域边界Hausdorff距离的拟合优度评分统计量，通过比较假设分布下的预测区域边界与由观测数据构建的共形预测集边界来量化模型失配程度，并允许通过选择不同评分函数、目标分布和投影方向同时探测模型设定的多个方面。理论上在高斯模型下刻画了该诊断量的性质，将其推广至评分函数集合的情形，并发展了适用于高维观测的投影实现方法。
+
+
 ### A local knockoff filter for controlling the boundary false discovery rate 
 
 - [ ] **分类**: Knockoff | **日期**: 2026-12-01

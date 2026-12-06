@@ -1744,5 +1744,11 @@
         "date": "2026-11-30",
         "tag": "Knockoff",
         "status": "todo"
+    },
+    "2612.04605v1": {
+        "title": "Conformal Predictive Recognition for Goodness of Fit",
+        "date": "2026-12-02",
+        "tag": "Conformal",
+        "status": "todo"
     }
 }
