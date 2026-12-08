@@ -3,9 +3,19 @@
 这是我通过脚本制作的论文速递版面，它将在北京时间每天早上八点调用 GitHub 机器人自动扫描 [arXiv](https://arxiv.org/) 上的关于 Knockoff 与 Conformal Prediction 的统计学论文。
 
 
-> 更新于: 2026-12-06
+> 更新于: 2026-12-08
 
 ---
+### PRISM Knockoff Importance Measures for Heterogeneous Data 
+
+- [ ] **分类**: Knockoff | **日期**: 2026-12-04
+- **链接**: [PDF](http://arxiv.org/abs/2612.08374v1)
+
+!!! note "AI 核心解读"
+
+    针对混合连续与分类输入，该论文构造了PRISM评分：连续变量基于导数或有限差分，分类变量基于拟合预测在各水平上的频率加权标准差且对参考编码不变，并在正则化训练路径上平均神经网络得分。理论上证明了在可加线性模型中PRISM评分可量化每个预测变量（含连续与分类）的拟合贡献，为knockoff滤波提供了具有编码不变性的预测变量级重要性度量。
+
+
 ### Conformal Predictive Recognition for Goodness of Fit 
 
 - [ ] **分类**: Conformal | **日期**: 2026-12-02

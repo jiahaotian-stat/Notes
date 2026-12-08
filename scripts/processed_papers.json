@@ -1750,5 +1750,11 @@
         "date": "2026-12-02",
         "tag": "Conformal",
         "status": "todo"
+    },
+    "2612.08374v1": {
+        "title": "PRISM Knockoff Importance Measures for Heterogeneous Data",
+        "date": "2026-12-04",
+        "tag": "Knockoff",
+        "status": "todo"
     }
 }
