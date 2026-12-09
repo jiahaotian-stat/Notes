@@ -3,9 +3,28 @@
 这是我通过脚本制作的论文速递版面，它将在北京时间每天早上八点调用 GitHub 机器人自动扫描 [arXiv](https://arxiv.org/) 上的关于 Knockoff 与 Conformal Prediction 的统计学论文。
 
 
-> 更新于: 2026-12-08
+> 更新于: 2026-12-09
 
 ---
+### A Nonparametric Statistics Approach to Feature Selection in Deep Neural Networks with Theoretical Guarantees 
+
+- [ ] **分类**: Knockoff | **日期**: 2025-12-15
+- **链接**: [PDF](http://arxiv.org/abs/2512.13565v2)
+
+!!! note "AI 核心解读"
+
+    该论文将深度前馈网络重构为多指标模型，利用二阶Stein公式的一步谱分解构造特征选择估计量，在神经网络与Hölder光滑函数两类非参数设定下分别建立了n=Ω(p^{3/2})的选取相合性及高维迭代筛选-选择下n=Õ(log p)的样本量保证。进一步将该估计量嵌入Model-X knockoff框架，在高斯设计下提出最大化增广协方差矩阵最小特征值的闭式CSO knockoff构造，实现无需阈值校准的有限样本FDR控制，并证明当p^{3/2}/n→0时渐近功效趋于1。
+
+### GeoUniCP: Geographic Conformal Prediction Whose Validity Follows the Observation Design 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-08
+- **链接**: [PDF](http://arxiv.org/abs/2612.12519v1)
+
+!!! note "AI 核心解读"
+
+    该论文将地理局部性建模与观测设计驱动的有效性分离，在单位概率抽样下借助加权共形构造使解释向量的边缘区间与联合箱在有限样本中达到名义覆盖率且不依赖空间相依结构，并对整群抽样给出期望遗漏上界、对固定权重筛选控制FDR。针对非随机站点，论文构造了可诊断设计偏离的检验量，并证明简单随机审计可恢复精确有限样本保证，且其精确分布可反向确定审计样本量。
+
+
 ### PRISM Knockoff Importance Measures for Heterogeneous Data 
 
 - [ ] **分类**: Knockoff | **日期**: 2026-12-04

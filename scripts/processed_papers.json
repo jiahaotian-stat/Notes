@@ -1756,5 +1756,17 @@
         "date": "2026-12-04",
         "tag": "Knockoff",
         "status": "todo"
+    },
+    "2512.13565v2": {
+        "title": "A Nonparametric Statistics Approach to Feature Selection in Deep Neural Networks with Theoretical Guarantees",
+        "date": "2025-12-15",
+        "tag": "Knockoff",
+        "status": "todo"
+    },
+    "2612.12519v1": {
+        "title": "GeoUniCP: Geographic Conformal Prediction Whose Validity Follows the Observation Design",
+        "date": "2026-12-08",
+        "tag": "Conformal",
+        "status": "todo"
     }
 }
