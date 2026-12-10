@@ -1768,5 +1768,17 @@
         "date": "2026-12-08",
         "tag": "Conformal",
         "status": "todo"
+    },
+    "2612.15426v1": {
+        "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+        "date": "2026-12-09",
+        "tag": "Conformal",
+        "status": "todo"
+    },
+    "2612.14238v1": {
+        "title": "Hierarchical Rank Aggregation: A Unified Framework for Conformal Prediction",
+        "date": "2026-12-09",
+        "tag": "Conformal",
+        "status": "todo"
     }
 }

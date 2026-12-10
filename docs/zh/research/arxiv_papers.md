@@ -3,9 +3,28 @@
 这是我通过脚本制作的论文速递版面，它将在北京时间每天早上八点调用 GitHub 机器人自动扫描 [arXiv](https://arxiv.org/) 上的关于 Knockoff 与 Conformal Prediction 的统计学论文。
 
 
-> 更新于: 2026-12-09
+> 更新于: 2026-12-10
 
 ---
+### Conformal Uncertainty Calibration for 3D Gaussian Splatting 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-09
+- **链接**: [PDF](http://arxiv.org/abs/2612.15426v1)
+
+!!! note "AI 核心解读"
+
+    该论文将共形预测引入3D高斯泼溅的不确定性校准，在预测图像空间中对任意不确定性评分构造像素级预测集，并给出有限样本、分布无关的覆盖保证。其核心在于以共形推断统一校准各类评分函数，使不确定性图具备可证明的统计有效性并支撑风险受控的决策。
+
+### Hierarchical Rank Aggregation: A Unified Framework for Conformal Prediction 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-09
+- **链接**: [PDF](http://arxiv.org/abs/2612.14238v1)
+
+!!! note "AI 核心解读"
+
+    HRA通过逐层坐标层级上的局部化差异算子构建秩共识，替代传统将多维结构压缩为标量评分的做法，在无分布假设下实现有限样本精确覆盖，并从理论上证明了包络保真性与局部序稳定性，规避了样本增广下Arrow不可能定理所隐含的秩波动。其分层设计保证无论采用何种差异度量都能防止预测区域向零密度空域过度扩张，从而构造出解耦且几何透明的超矩形预测集。
+
+
 ### A Nonparametric Statistics Approach to Feature Selection in Deep Neural Networks with Theoretical Guarantees 
 
 - [ ] **分类**: Knockoff | **日期**: 2025-12-15
