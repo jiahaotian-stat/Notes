@@ -1780,5 +1780,11 @@
         "date": "2026-12-09",
         "tag": "Conformal",
         "status": "todo"
+    },
+    "2612.15806v1": {
+        "title": "Instance-Dependent Conformal Prediction with Temporal Adaptation for Time-Series Forecasting",
+        "date": "2026-12-09",
+        "tag": "Conformal",
+        "status": "todo"
     }
 }

@@ -3,9 +3,19 @@
 这是我通过脚本制作的论文速递版面，它将在北京时间每天早上八点调用 GitHub 机器人自动扫描 [arXiv](https://arxiv.org/) 上的关于 Knockoff 与 Conformal Prediction 的统计学论文。
 
 
-> 更新于: 2026-12-10
+> 更新于: 2026-12-13
 
 ---
+### Instance-Dependent Conformal Prediction with Temporal Adaptation for Time-Series Forecasting 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-09
+- **链接**: [PDF](http://arxiv.org/abs/2612.15806v1)
+
+!!! note "AI 核心解读"
+
+    该论文通过将残差按模型预测不确定性进行归一化，构造了依赖实例的评分函数，使共形分位数能够反映每个预测实例的难度差异；同时引入持续更新的校准窗口实现时间自适应，并基于该评分函数给出有限样本下覆盖保证的理论推导。其核心创新在于将实例依赖归一化与时间自适应校准相结合，在非可交换时间序列下维持接近目标水平的经验覆盖率并显著收窄预测区间宽度。
+
+
 ### Conformal Uncertainty Calibration for 3D Gaussian Splatting 
 
 - [ ] **分类**: Conformal | **日期**: 2026-12-09
