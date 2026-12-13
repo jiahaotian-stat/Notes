@@ -150,6 +150,8 @@ plugins:
             "第十章：似然检验": "Ch 10: Likelihood Ratio Tests"
             "第十一章：经验似然": "Ch 11: Empirical Likelihood"
             "第十二章：UMP检验": "Ch 12: UMP Tests"
+            "第十三章：UMPU 理论": "Ch 13: UMPU Theory"
+            "第十四章：含干扰参数UMPU": "Ch 14: Conditional UMPU Tests with Nuisance Parameters"
             "🔲 矩阵计算": "🔲 Matrix Computation"
             "矩阵计算课程概览": "Matrix Computation Course Overview"
             "第一章：矩阵范数": "Ch 1: Matrix Norms"
@@ -327,6 +329,9 @@ nav:
               - 第十章：似然检验: zh/Advanced_Stat/10EfficientEstimationAndLikelihoodTests.md
               - 第十一章：经验似然: zh/Advanced_Stat/11EmpiricalLikelihoodAndNonparametricLikelihood.md
               - 第十二章：UMP检验: zh/Advanced_Stat/12NeymanPearsonMLRAndOneSidedUMPTests.md
+              - 第十三章：UMPU 理论: zh/Advanced_Stat/13UnbiasedTestsAndUMPUTheory.md
+              - 第十四章：含干扰参数UMPU: zh/Advanced_Stat/14ConditionalUMPUTestsWithNuisanceParameters.md
+
 
           - 📝 习题:
               - Homework 1: zh/Advanced_Stat/sol_1.md
