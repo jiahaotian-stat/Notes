@@ -3,9 +3,19 @@
 这是我通过脚本制作的论文速递版面，它将在北京时间每天早上八点调用 GitHub 机器人自动扫描 [arXiv](https://arxiv.org/) 上的关于 Knockoff 与 Conformal Prediction 的统计学论文。
 
 
-> 更新于: 2026-12-13
+> 更新于: 2026-12-14
 
 ---
+### Population Gradient Equilibrium under Distribution Drift 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-10
+- **链接**: [PDF](http://arxiv.org/abs/2612.17612v1)
+
+!!! note "AI 核心解读"
+
+    该论文针对分布漂移下的部署期种群梯度均衡，通过精确有限时间恒等式将检查点采样的期望部署梯度分解为端点项与场失配项，并构造弱/强种群恢复性条件以控制端点贡献、给出逻辑损失、分位数损失和平方损失下强恢复性的充分条件。同时，论文对滚动批优化建立残差、估计项与场失配的分解恒等式，在时间依赖下界定估计项并导出三种损失下两种部署规则的精确失配公式，进而证明对典型广义线性模型平均检查点均值可在无需随机化的情况下保持残差矩且不增加凸损失。
+
+
 ### Instance-Dependent Conformal Prediction with Temporal Adaptation for Time-Series Forecasting 
 
 - [ ] **分类**: Conformal | **日期**: 2026-12-09

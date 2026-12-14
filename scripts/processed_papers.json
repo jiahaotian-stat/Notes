@@ -1786,5 +1786,11 @@
         "date": "2026-12-09",
         "tag": "Conformal",
         "status": "todo"
+    },
+    "2612.17612v1": {
+        "title": "Population Gradient Equilibrium under Distribution Drift",
+        "date": "2026-12-10",
+        "tag": "Conformal",
+        "status": "todo"
     }
 }
