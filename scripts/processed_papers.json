@@ -1792,5 +1792,35 @@
         "date": "2026-12-10",
         "tag": "Conformal",
         "status": "todo"
+    },
+    "2612.28949v1": {
+        "title": "Halfspace Depth on Metric Spaces: Axioms and Geometry",
+        "date": "2026-12-17",
+        "tag": "Conformal",
+        "status": "todo"
+    },
+    "2612.25390v1": {
+        "title": "Conformal Prediction of Complier Individual Treatment Effects with Survival Data",
+        "date": "2026-12-15",
+        "tag": "Conformal",
+        "status": "todo"
+    },
+    "2612.24683v1": {
+        "title": "Learning Output Partitions for Interpretable and Efficient Multivariate Conformal Prediction",
+        "date": "2026-12-15",
+        "tag": "Conformal",
+        "status": "todo"
+    },
+    "2612.23997v1": {
+        "title": "Bootstrap Localized Conformal Prediction: Decoupling Response Noise from Sample-Induced Uncertainty",
+        "date": "2026-12-15",
+        "tag": "Conformal",
+        "status": "todo"
+    },
+    "2612.23665v1": {
+        "title": "ConformalEDA: Coverage-Guaranteed ML Predictors and Risk-Controlled Decisions in the Physical Design Flow",
+        "date": "2026-12-15",
+        "tag": "Conformal",
+        "status": "todo"
     }
 }

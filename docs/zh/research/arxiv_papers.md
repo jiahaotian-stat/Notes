@@ -3,9 +3,55 @@
 这是我通过脚本制作的论文速递版面，它将在北京时间每天早上八点调用 GitHub 机器人自动扫描 [arXiv](https://arxiv.org/) 上的关于 Knockoff 与 Conformal Prediction 的统计学论文。
 
 
-> 更新于: 2026-12-14
+> 更新于: 2026-12-18
 
 ---
+### Halfspace Depth on Metric Spaces: Axioms and Geometry 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-17
+- **链接**: [PDF](http://arxiv.org/abs/2612.28949v1)
+
+!!! note "AI 核心解读"
+
+    该论文在一般度量空间上构建了不依赖线性或测地结构的深度公理体系，通过角对称性与Pareto介于性刻画统计深度，并证明自由站点度量半空间深度可能对两个任意接近等权观测的唯一中点赋予零深度，从而引出将度量半空间一个站点锚定于待评点的锚定半空间深度。论文进一步在唯一测地Polish空间与完备连通无边界黎曼流形上建立角中心处的极大性及锚定深度等于1/2的理论性质，证明锚定与自由站点深度对全体等权两点分布一致当且仅当空间（在缩放意义下）为欧氏空间、圆球面或实双曲空间，并给出样本锚定深度期望一致误差的n^{-1/2}阶上界与加性崩溃点的尖锐下界。
+
+### Conformal Prediction of Complier Individual Treatment Effects with Survival Data 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-15
+- **链接**: [PDF](http://arxiv.org/abs/2612.25390v1)
+
+!!! note "AI 核心解读"
+
+    该论文针对依从者个体处理效应（ITE）的共形推断中存在的概念偏移问题，提出了一种新颖的依从者靶向自助重采样程序并结合右删失调整，在工具变量框架下无需无未测混杂假设即可构造具有显式覆盖保证的预测区间。理论上建立了所提方法的覆盖保证与渐近性质（包括双稳健性），并通过专门的ITE采样程序同时处理两个反事实结果的删失，从而为潜在依从者群体的ITE提供个体化推断。
+
+### Learning Output Partitions for Interpretable and Efficient Multivariate Conformal Prediction 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-15
+- **链接**: [PDF](http://arxiv.org/abs/2612.24683v1)
+
+!!! note "AI 核心解读"
+
+    该论文在椭圆分布假设下证明了最小化预测区域体积的成对输出划分等价于最大化各输出对条件互信息之和，并据此构造了基于椭圆性和无分布假设的两种FMCP评分与划分学习方案。理论上建立了oracle设定下的有限样本联合覆盖保证、高斯情形下基于估计参数的覆盖界以及最优划分恢复的有限样本保证，同时揭示了分组非一致性评分与联合校准对分组平衡的影响并统一了现有方法。
+
+### Bootstrap Localized Conformal Prediction: Decoupling Response Noise from Sample-Induced Uncertainty 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-15
+- **链接**: [PDF](http://arxiv.org/abs/2612.23997v1)
+
+!!! note "AI 核心解读"
+
+    该论文在条件正态近似下识别了bootstrap预测中位绝对偏差（MAD）的统计目标，并推导出固定尺度映射可实现局部覆盖的充要判据，进而刻画了全局偏移量所诱导的覆盖再分配机制。其核心创新在于将训练离散度估计、宽度表示变换与区间选择目标三层解耦，证明仅精确估计bootstrap离散度不足以消除局部欠覆盖，必须同时评估允许的宽度约束与选择目标。
+
+### ConformalEDA: Coverage-Guaranteed ML Predictors and Risk-Controlled Decisions in the Physical Design Flow 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-15
+- **链接**: [PDF](http://arxiv.org/abs/2612.23665v1)
+
+!!! note "AI 核心解读"
+
+    该论文针对物理设计数据中样本呈精确重复簇、设计族数量有限且标签为分布而非单点的非可交换结构，推导了样本级校准的泄漏下界与族极大规则的置信上限K/(K+1)，并构造了(τ, α)标签分布覆盖准则及多样本抽取校准方法以在有限样本下认证该覆盖性质。其理论性质表明单次抽取校准在单位仅含一个输入时低于目标而抽取平均校准在各计数基准上均失效，唯有基于设计级单元分数的多样本校准能在新设计上认证(0.75, 0.1)覆盖并将热点漏检率与误中止率分别控制在0.091与0.088（预算0.1）。
+
+
 ### Population Gradient Equilibrium under Distribution Drift 
 
 - [ ] **分类**: Conformal | **日期**: 2026-12-10
