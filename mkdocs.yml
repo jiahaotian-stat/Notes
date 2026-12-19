@@ -166,6 +166,7 @@ plugins:
             "第十章：特征值问题": "Ch 10: Eigenvalue Problems"
             "第十一章：特征值扰动": "Ch 11: Eigenvalue Perturbation"
             "第十二章：Hessenberg 形": "Ch 12: Hessenberg Form"
+            "第十三章：对称特征值问题": "Ch 13: Symmetric Eigenvalue Problems"
             "🤖 统计学习": "🤖 Statistical Learning"
             "统计学习课程概览": "Statistical Learning Course Overview"
             "第一章：KNN": "Ch 1: K-Nearest Neighbors"
@@ -351,6 +352,7 @@ nav:
               - 第十章：特征值问题: zh/Matrix_Comp/10UnsymmetricEigenvalueProblems.md
               - 第十一章：特征值扰动: zh/Matrix_Comp/11EigenvaluePerturbationAndQRIteration.md
               - 第十二章：Hessenberg 形: zh/Matrix_Comp/12HessenbergRealSchurAndRankDeficiency.md
+              - 第十三章：对称特征值问题: zh/Matrix_Comp/13SymmetricEigenvalueProblems.md
       - 🤖 统计学习:
           - 统计学习课程概览: zh/Statistical_Learning/0Intro.md
           - 📖 笔记:
