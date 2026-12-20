@@ -3,9 +3,19 @@
 这是我通过脚本制作的论文速递版面，它将在北京时间每天早上八点调用 GitHub 机器人自动扫描 [arXiv](https://arxiv.org/) 上的关于 Knockoff 与 Conformal Prediction 的统计学论文。
 
 
-> 更新于: 2026-12-18
+> 更新于: 2026-12-20
 
 ---
+### Distribution-free disk regression (DFDR) with the Poincaré metric: applications to astigmatism data 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-13
+- **链接**: [PDF](http://arxiv.org/abs/2612.20990v1)
+
+!!! note "AI 核心解读"
+
+    该论文将预测变量与响应变量嵌入庞加莱圆盘使双曲距离等于幅值，并以实线性变换加Möbius平移构造条件Fréchet中位数的回归模型，其中实线性部分分解为各向同性传递与依赖方向的反射分量；估计通过最小化未平方双曲距离实现且无需误差密度假设，在误差方向均值为零时模型中心化，并证明了可识别性与存在性条件、圆盘等距变换下的等变性、相合性、带几何三明治协方差的渐近正态性、配对自助法相合性及受限损失对比的极限分布。
+
+
 ### Halfspace Depth on Metric Spaces: Axioms and Geometry 
 
 - [ ] **分类**: Conformal | **日期**: 2026-12-17

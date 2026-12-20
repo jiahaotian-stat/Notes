@@ -1822,5 +1822,11 @@
         "date": "2026-12-15",
         "tag": "Conformal",
         "status": "todo"
+    },
+    "2612.20990v1": {
+        "title": "Distribution-free disk regression (DFDR) with the Poincaré metric: applications to astigmatism data",
+        "date": "2026-12-13",
+        "tag": "Conformal",
+        "status": "todo"
     }
 }
