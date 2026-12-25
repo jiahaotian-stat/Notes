@@ -1828,5 +1828,35 @@
         "date": "2026-12-13",
         "tag": "Conformal",
         "status": "todo"
+    },
+    "2612.41079v1": {
+        "title": "Cross-conformal Gaussian process regression with locally adaptive prediction intervals for reliable data-driven electric motor design",
+        "date": "2026-12-24",
+        "tag": "Conformal",
+        "status": "todo"
+    },
+    "2612.40461v1": {
+        "title": "Beyond Exchangeability: A Comprehensive Benchmark of Conformal Prediction Under Covariate Shifts",
+        "date": "2026-12-24",
+        "tag": "Conformal",
+        "status": "todo"
+    },
+    "2612.34865v1": {
+        "title": "When Should Models Adapt? Calibrated Point-wise Gains from the Flip Set",
+        "date": "2026-12-21",
+        "tag": "Conformal",
+        "status": "todo"
+    },
+    "2612.30058v1": {
+        "title": "Reflected Fenchel-Young Conformal Calibration for Decision-Aware Contextual Robust Optimization",
+        "date": "2026-12-18",
+        "tag": "Conformal",
+        "status": "todo"
+    },
+    "2612.37053v1": {
+        "title": "Conformal Prediction for Time-Series Forecasting: A Large-Scale Empirical Study",
+        "date": "2026-12-01",
+        "tag": "Conformal",
+        "status": "todo"
     }
 }

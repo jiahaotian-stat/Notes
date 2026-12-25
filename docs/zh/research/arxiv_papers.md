@@ -3,9 +3,55 @@
 这是我通过脚本制作的论文速递版面，它将在北京时间每天早上八点调用 GitHub 机器人自动扫描 [arXiv](https://arxiv.org/) 上的关于 Knockoff 与 Conformal Prediction 的统计学论文。
 
 
-> 更新于: 2026-12-20
+> 更新于: 2026-12-25
 
 ---
+### Cross-conformal Gaussian process regression with locally adaptive prediction intervals for reliable data-driven electric motor design 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-24
+- **链接**: [PDF](http://arxiv.org/abs/2612.41079v1)
+
+!!! note "AI 核心解读"
+
+    该论文将GP回归与基于CV+（含jackknife+特例）的交叉共形预测结合，在超参数独立于训练数据估计时推导出闭式折外表达式，并证明对独立估计超参数与学生化残差，jackknife+与全共形预测重合从而改进覆盖保证。其构造以GP预测标准差或嵌套交叉验证残差学习的尺度函数归一化非一致性评分以实现局部自适应区间，并在保持覆盖保证的设置下给出有限样本无分布覆盖的理论性质。
+
+### Beyond Exchangeability: A Comprehensive Benchmark of Conformal Prediction Under Covariate Shifts 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-24
+- **链接**: [PDF](http://arxiv.org/abs/2612.40461v1)
+
+!!! note "AI 核心解读"
+
+    该论文通过系统基准测试揭示了基于密度比加权、估计方程校准、条件保证与分布鲁棒四类共形预测方法在协变量偏移下的理论假设差异，并量化了倾向得分模型误设与鲁棒半径选择对目标覆盖率和区间效率的敏感性。其核心贡献在于构建了统一框架下跨低维与高维模拟及真实数据的比较基准，证明现有方法在高维和重叠不足情形下均无法同时保证近名义覆盖与信息性区间，并开源了可复现的全部方法实现。
+
+### When Should Models Adapt? Calibrated Point-wise Gains from the Flip Set 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-21
+- **链接**: [PDF](http://arxiv.org/abs/2612.34865v1)
+
+!!! note "AI 核心解读"
+
+    该论文将TTA的部署决策形式化为对翻转集（flip set）中修正与错误翻转的划分学习问题，构造了基于逐点增益的评分函数以仅保留期望为修正的翻转，并利用域级共形预测对决策进行校准，从而在可交换性假设下给出新域上劣于原模型的比例不超过α的理论保证。其核心统计推导在于将不可观测的翻转正确性分解通过标注偏移域学习，并证明无论所学划分质量如何，共形校准均能控制域级伤害率。
+
+### Reflected Fenchel-Young Conformal Calibration for Decision-Aware Contextual Robust Optimization 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-18
+- **链接**: [PDF](http://arxiv.org/abs/2612.30058v1)
+
+!!! note "AI 核心解读"
+
+    该论文揭示了直接校准遗憾集会导致鲁棒优化唯一恢复名义决策的自中心现象，并构造了反射Fenchel-Young共形评分函数，将其精确分解为名义遗憾、预测下事后优化器的次优性及反射稳定性间隙三项。基于分裂共形校准给出了有限样本边际保证，并刻画了校准集改进最坏情况遗憾的条件及带最优性证书的主-定价算法。
+
+### Conformal Prediction for Time-Series Forecasting: A Large-Scale Empirical Study 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-01
+- **链接**: [PDF](http://arxiv.org/abs/2612.37053v1)
+
+!!! note "AI 核心解读"
+
+    该论文首次在统一滚动原点协议下对33种共58种配置的共形预测方法进行大规模实证比较，并构造了相对共形加权区间评分（rcWIS）这一以同序列上分割共形预测为参照的归一化评分函数，其补量PFVA直接度量方法相对分割共形的改进比例。研究进一步将缺失、无穷或倒置预测及被拒绝的置信水平计为失败而非剔除，揭示了失败评分规则对方法排名的决定性影响，并发现65/66种配置在90%水平下覆盖不足（中位覆盖84%）以及免训练的季节池共形方法排名第一。
+
+
 ### Distribution-free disk regression (DFDR) with the Poincaré metric: applications to astigmatism data 
 
 - [ ] **分类**: Conformal | **日期**: 2026-12-13
