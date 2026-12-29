@@ -3,9 +3,46 @@
 这是我通过脚本制作的论文速递版面，它将在北京时间每天早上八点调用 GitHub 机器人自动扫描 [arXiv](https://arxiv.org/) 上的关于 Knockoff 与 Conformal Prediction 的统计学论文。
 
 
-> 更新于: 2026-12-25
+> 更新于: 2026-12-29
 
 ---
+### Multilayer False Discovery Rate Control for the Cox Model via Data-splitting-based e-values 
+
+- [ ] **分类**: Knockoff | **日期**: 2026-12-27
+- **链接**: [PDF](http://arxiv.org/abs/2612.43257v1)
+
+!!! note "AI 核心解读"
+
+    该论文在Cox模型下基于数据分拆构造去偏Lasso镜像统计量，并将其跨重复分拆转化为去随机化的复合e值，进而通过e-filter实现跨层级的错误率控制。理论上在标准正则条件下证明了所提eDS方法对所有层级的错误发现率具有渐近控制性质。
+
+### When Does Conformal Recalibration Improve Proper Scores? Exact MCB-DSC Decomposition, Break-Even Thresholds, Score-Guided Conformalization, and Cross-Modality Regimes 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-27
+- **链接**: [PDF](http://arxiv.org/abs/2612.43267v1)
+
+!!! note "AI 核心解读"
+
+    该论文严格推导了保形重校准改进恰当评分规则的充要条件，即精确的MCB-DSC分解判据ΔMCB > ΔDSC，并证明局部归一化评分可将同方差单形状下界I(R;X)替换为I(Z;X)且消除参数误设的KL散度项。论文进一步导出分裂CQR的精确盈亏阈值律G_IS = ((b−τ)²−D_n)/α（覆盖误差超过√D_n时区间评分才改善），并给出Venn-Abers的有限样本oracle不等式（对数损失≤2√(2/N)、Brier≤√(2/N)）与O(n⁻²)的ROC AUC界，同时构造了在保持精确分裂有效性的前提下防止双峰分布ΔDSC坍塌的ScoreGuidedConformal评分函数。
+
+### Robust Empirical Bayes for Subgroup Conformal Prediction 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-25
+- **链接**: [PDF](http://arxiv.org/abs/2612.41729v1)
+
+!!! note "AI 核心解读"
+
+    该论文基于源亚组估计先验参数，并在源与目标冲突时收缩借用权重，构造了具有有限样本覆盖保证的Subgroup-REB共形评分程序。理论上给出了源均值足够准确时预测集期望长度有限样本缩减的充分条件，并在正则条件下证明即使源与目标存在差异，该方法仍可渐近达到oracle预测集长度。
+
+### When Should Models Adapt? Risk-Controlled Test-Time Adaptation for Out-of-Distribution (OOD) Generalization via Conformal Prediction 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-21
+- **链接**: [PDF](http://arxiv.org/abs/2612.34865v2)
+
+!!! note "AI 核心解读"
+
+    该论文将TTA的部署决策形式化为对翻转集（flip set）中修正与错误翻转的二元划分学习问题，构造了基于域级共形预测的CAG-Nest评分与校准机制，在可交换性假设下给出了无论学习到的划分质量如何、新域上劣于部署模型的比例至多为α的分布无关理论保证。其进一步表明简单的逐点增益回归器与CAG-Nest性能差距在0.2个点以内，从统计上论证了“学习保留哪些翻转”而非更新本身构成了增益的主要来源。
+
+
 ### Cross-conformal Gaussian process regression with locally adaptive prediction intervals for reliable data-driven electric motor design 
 
 - [ ] **分类**: Conformal | **日期**: 2026-12-24

@@ -1858,5 +1858,29 @@
         "date": "2026-12-01",
         "tag": "Conformal",
         "status": "todo"
+    },
+    "2612.43257v1": {
+        "title": "Multilayer False Discovery Rate Control for the Cox Model via Data-splitting-based e-values",
+        "date": "2026-12-27",
+        "tag": "Knockoff",
+        "status": "todo"
+    },
+    "2612.43267v1": {
+        "title": "When Does Conformal Recalibration Improve Proper Scores? Exact MCB-DSC Decomposition, Break-Even Thresholds, Score-Guided Conformalization, and Cross-Modality Regimes",
+        "date": "2026-12-27",
+        "tag": "Conformal",
+        "status": "todo"
+    },
+    "2612.41729v1": {
+        "title": "Robust Empirical Bayes for Subgroup Conformal Prediction",
+        "date": "2026-12-25",
+        "tag": "Conformal",
+        "status": "todo"
+    },
+    "2612.34865v2": {
+        "title": "When Should Models Adapt? Risk-Controlled Test-Time Adaptation for Out-of-Distribution (OOD) Generalization via Conformal Prediction",
+        "date": "2026-12-21",
+        "tag": "Conformal",
+        "status": "todo"
     }
 }
