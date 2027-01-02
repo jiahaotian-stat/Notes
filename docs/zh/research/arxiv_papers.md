@@ -3,9 +3,46 @@
 这是我通过脚本制作的论文速递版面，它将在北京时间每天早上八点调用 GitHub 机器人自动扫描 [arXiv](https://arxiv.org/) 上的关于 Knockoff 与 Conformal Prediction 的统计学论文。
 
 
-> 更新于: 2026-12-29
+> 更新于: 2027-01-02
 
 ---
+### E-Value Aggregation for Robust GhostKnockoff Inference under Covariance Misspecification 
+
+- [ ] **分类**: Knockoff | **日期**: 2026-12-30
+- **链接**: [PDF](http://arxiv.org/abs/2612.48027v1)
+
+!!! note "AI 核心解读"
+
+    该论文将GhostKnockoff的多次随机实现转化为e值并进行聚合，通过e-BH过程在协方差近似误差与生成随机性并存时实现FDR控制，并推导出工作协方差固定或独立估计情形下高斯协方差误设的FDR上界。其理论刻画了误设导致的FDR膨胀与弱信号下功效骤降的权衡，为基于汇总统计量的稳健变量选择提供了可证明的统计保证。
+
+### Learning from Few Extremes: Conformal Prediction Using L-Moments 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-28
+- **链接**: [PDF](http://arxiv.org/abs/2612.44624v1)
+
+!!! note "AI 核心解读"
+
+    该论文基于广义帕累托分布的L-矩估计构造极端分位数上界，将估计值按依赖于估计形状参数、尾部观测数与目标置信水平的乘数向上调整，并通过大规模数值计算预先制表以供查表快速计算。理论性质上，该查表界在保持目标覆盖率的条件下克服了基于最大似然估计的剖面似然与自助法界过度保守的缺陷，在满足覆盖率的各方法中给出最短预测区间。
+
+### Localized Conformal Risk Control 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-28
+- **链接**: [PDF](http://arxiv.org/abs/2612.44381v1)
+
+!!! note "AI 核心解读"
+
+    该论文将Guan的局部化共形预测从零一误覆盖损失推广至一般有界单调损失，通过成对局部化器估计条件风险并构造候选补全损失曲线与无候选双包络规则（下包络认证局部风险容差、上包络给出部署阈值）两种互补程序。理论上利用中心对称化局部化证明两种程序均保持有限样本边际有效性，并在正则条件下推导出预测集的条件风险收敛至目标水平α。
+
+### Learning Output Partitions for Interpretable and Efficient Multivariate Conformal Prediction 
+
+- [ ] **分类**: Conformal | **日期**: 2026-12-15
+- **链接**: [PDF](http://arxiv.org/abs/2612.24683v2)
+
+!!! note "AI 核心解读"
+
+    该论文在椭圆分布假设下严格推导出使预测区域体积最小化的成对输出划分等价于最大化各输出对条件互信息之和，从而为输出坐标划分提供了信息论准则。基于此，作者构造了分别依赖椭圆性和无分布假设的两种FMCP评分与校准方案，并建立了oracle有限样本覆盖保证、高斯情形下参数估计的覆盖界以及最优划分恢复的有限样本理论保证。
+
+
 ### Multilayer False Discovery Rate Control for the Cox Model via Data-splitting-based e-values 
 
 - [ ] **分类**: Knockoff | **日期**: 2026-12-27

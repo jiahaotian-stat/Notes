@@ -1882,5 +1882,29 @@
         "date": "2026-12-21",
         "tag": "Conformal",
         "status": "todo"
+    },
+    "2612.48027v1": {
+        "title": "E-Value Aggregation for Robust GhostKnockoff Inference under Covariance Misspecification",
+        "date": "2026-12-30",
+        "tag": "Knockoff",
+        "status": "todo"
+    },
+    "2612.44624v1": {
+        "title": "Learning from Few Extremes: Conformal Prediction Using L-Moments",
+        "date": "2026-12-28",
+        "tag": "Conformal",
+        "status": "todo"
+    },
+    "2612.44381v1": {
+        "title": "Localized Conformal Risk Control",
+        "date": "2026-12-28",
+        "tag": "Conformal",
+        "status": "todo"
+    },
+    "2612.24683v2": {
+        "title": "Learning Output Partitions for Interpretable and Efficient Multivariate Conformal Prediction",
+        "date": "2026-12-15",
+        "tag": "Conformal",
+        "status": "todo"
     }
 }
